@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geowalk"
+version = "0.8.0"
+description = "Métodos estocásticos de trajetória para problemas de valor de contorno nas geociências"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-xdist>=3"]
+
+[tool.setuptools.packages.find]
+include = ["geowalk*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# A suite e' dominada por gates de Monte Carlo INDEPENDENTES -> xdist e' quase
+# linear nos nucleos. Para serial (debug/1 teste): `-n0`.
+addopts = "-n auto"
+markers = [
+    "slow: gate de acuracia que roda o motor a N alto ou multi-semente (minutos). Loop de desenvolvimento: `pytest -m 'not slow'`.",
+]

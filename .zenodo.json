@@ -1,0 +1,29 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "title": "geowalk: stochastic trajectory methods for boundary value problems in the geosciences",
+  "version": "0.8.0",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Arana, Daniel",
+      "affiliation": "Federal University of Paraná",
+      "orcid": "0000-0003-3569-2441"
+    }
+  ],
+  "description": "<p><code>geowalk</code> is a pure-Python (NumPy-only) library that solves elliptic boundary value problems pointwise, as expectations over Brownian trajectories, without a mesh and with a native Monte Carlo error bar. It is the numerical core of a manuscript on the stochastic solution of the geodetic boundary value problem.</p><p>Engines: walk on spheres for the interior Dirichlet problem; reflected Brownian motion with boundary local time for the coercive Robin problem (a strip estimator, biased by construction and calibrated); an exact walk-on-stars Robin engine for normal reflection, with no strip bias; oblique reflection (strip engine only); the Kelvin transform for exterior problems on spheres, spheroids and star-shaped graph domains; and a common <code>PVCSolver</code> interface with validation against closed-form truths. Experimental modules (screened Poisson and Helmholtz, variable coefficients, coupled-path covariances, occupation times and sensitivities, stationary adjoint, pseudo-marginal inference) are included but fall outside the scope of the accompanying manuscript.</p><p>Every engine is tested against closed-form solutions, over several random seeds, with bias-aware tolerances; the test suite is part of the deposit. The native error bar measures Monte Carlo noise only, never a bias common to all trajectories.</p><p>The code is identical to tag <code>v0.8.0</code> of the authors' development repository (commit <code>7267d991f1b0</code>), the version the accompanying manuscript's computations pin; only the README, licence and citation files were added for the deposit. Code comments and part of the docstrings are in Portuguese.</p>",
+  "keywords": [
+    "walk on spheres",
+    "walk on stars",
+    "reflected Brownian motion",
+    "local time",
+    "Feynman-Kac",
+    "Monte Carlo",
+    "Kelvin transform",
+    "Robin boundary condition",
+    "geodetic boundary value problem",
+    "physical geodesy"
+  ],
+  "notes": "Python 3.11 or later; the only run-time dependency is NumPy. The DOI of the accompanying manuscript will be added as a related identifier once it exists."
+}

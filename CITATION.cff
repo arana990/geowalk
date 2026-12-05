@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "geowalk: stochastic trajectory methods for boundary value problems in the geosciences"
+message: "If you use this software, please cite it as below."
+type: software
+version: 0.8.0
+date-released: 2026-10-03
+authors:
+  - family-names: Arana
+    given-names: Daniel
+    affiliation: "Federal University of Paraná"
+    orcid: "https://orcid.org/0000-0003-3569-2441"
+abstract: >-
+  A pure-Python (NumPy-only) library that solves elliptic boundary value problems
+  pointwise, as expectations over Brownian trajectories, without a mesh and with a
+  native Monte Carlo error bar: walk on spheres (Dirichlet), reflected Brownian
+  motion with boundary local time (Robin), an exact walk-on-stars Robin engine for
+  normal reflection, and the Kelvin transform for exterior problems. It is the
+  numerical core of a manuscript on the stochastic solution of the geodetic
+  boundary value problem.
+keywords:
+  - walk on spheres
+  - walk on stars
+  - reflected Brownian motion
+  - local time
+  - Monte Carlo
+  - Kelvin transform
+  - geodetic boundary value problem
+license: MIT
